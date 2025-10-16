@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Erfahre mehr über Homie Simson – ein revolutionärer Künstler in der modernen Kunstwelt.">
+    <meta name="keywords" content="Homie Simson, Hip-Hop, Rap, Künstler, Musik, Hamburg, Unfiltered Art">
+    <meta name="author" content="Unfiltered Art">
+    <title>Homie Simson | Unfiltered Art</title>
+    <link rel="stylesheet" href="/css/Jelizza.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='85' font-size='90'>💜</text></svg>">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="/">
+                <img src="/img/2.png" alt="Unfiltered Art Logo">
+            </a>
+        </div>
+        <button id="menu-button">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="/kuenstler">Künstler</a></li>
+                <li><a href="/mission">Mission</a></li>
+                <li><a href="/features">Funktionen</a></li>
+                <li><a href="/bewerben">Bewerben</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <video autoplay muted loop playsinline id="background-video">
+                <source src="/vid/HS -2_1737406115332.mp4" type="video/mp4">
+                Ihr Browser unterstützt dieses Video-Format nicht.
+            </video>
+            <div class="hero-content">
+                <img src="/img/h1.png" alt="Bild von Homie Simson">
+                <div>
+                    <h1>Homie Simson</h1>
+                    <p>Ein herausragender Künstler, der die moderne Kunstwelt revolutioniert.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="biography">
+            <h2>Biografie</h2>
+            <p>Homie Simson – Eine außergewöhnliche Lebensreise vom pulsierenden Südafrika.</p>
+
+            <div class="accordion">
+                <button class="accordion-btn">
+                    <i class="fas fa-user"></i> Steckbrief
+                </button>
+                <div class="accordion-content">
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Geburtsort: Mbabane, Eswatini</li>
+                        <li><i class="fas fa-music"></i> Musikrichtung: Hip-Hop, Rap und mehr</li>
+                        <li><i class="fas fa-calendar-alt"></i> Geburtsjahr: 1994</li>
+                        <li><i class="fas fa-envelope"></i> E-Mail: info@unf-art.de</li>
+                        <li><i class="fas fa-globe"></i> Heimat: Hamburg</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="spotify-embed">
+            <iframe style="width: 100%; max-width: 800px; height: 352px; margin: 0 auto; display: block; border-radius: 12px;" src="https://open.spotify.com/embed/artist/7IYCdVrlL54CazHmS0Jwka?utm_source=generator&theme=0" title="Spotify player" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </section>
+
+        <section class="youtube-embed">
+            <iframe style="width: 100%; max-width: 800px; height: 352px; margin: 0 auto; display: block; border-radius: 12px;" src="https://www.youtube.com/embed/MlrHw6zZ5KE?si=FDkXDt0TyityU_9L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </section>
+
+        <section class="social-links">
+            <h2>Folge Homie Simson auf</h2>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/homie.simson/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@homie.simson?_t=ZN-8u7nJYqOK9O&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://open.spotify.com/intl-de/artist/7IYCdVrlL54CazHmS0Jwka?si=HM3NE0jOQCyzsfHjitVUcA" target="_blank"><i class="fab fa-spotify"></i></a>
+            </div>
+        </section>
+
+        <section class="contact">
+            <h2>📧<br>Kontakt</h2>
+            <p>Interessiert an den Werken von Homie Simson? Nehmen Sie Kontakt auf:</p>
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">E-Mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Nachricht:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Absenden</button>
+            </form>
+            <div id="response-message" class="message-box"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Unfiltered Art. Alle Rechte vorbehalten.</p>
+        <ul class="social-media">
+            <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/unfilteredart.official/"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.tiktok.com/@unfilteredartofficial"><i class="fab fa-tiktok"></i></a></li>
+        </ul>
+        <p class="impressum">
+            <a href="impressum">Impressum</a>
+        </p>
+    </footer>
+        <script src="/js/profile.js"></script>
+</body>
+</html>
